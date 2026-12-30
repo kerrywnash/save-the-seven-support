@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="wordmark" viewBox="0 0 440 176" role="img" aria-label="Save the Seven" fill-rule="evenodd">
+ <title>Save the Seven</title>
+ <defs>
+  <linearGradient id="busYellow" x1="0" y1="0" x2=".18" y2="1">
+   <stop offset="0" stop-color="#ffe49a"/><stop offset=".34" stop-color="#ffd268"/><stop offset="1" stop-color="#ffb53b"/>
+  </linearGradient>
+  <path id="blockE" d="M0 0H71V24H27V46H63V70H27V94H71V118H0Z"/>
+ </defs>
+ <g transform="translate(3 0)" fill="#f4f7f3">
+  <path d="M0 17H54V21H0ZM381 17H435V21H381Z"/>
+  <g transform="translate(72)">
+   <path d="M0 6L6 0H26L32 6V13H23V8H9V15L32 21V33L26 39H6L0 33V26H9V31H23V27L0 21Z"/>
+   <path d="M41 39L50 0H68L77 39H67L65 31H53L51 39ZM54 23H64L60 8H58Z"/>
+   <path d="M83 0H93L100 30H102L109 0H119L110 39H92Z"/>
+   <path d="M129 0H158V8H138V15H155V23H138V31H158V39H129Z"/>
+   <path d="M180 0H212V8H201V39H191V8H180Z"/>
+   <path d="M222 0H231V15H243V0H252V39H243V23H231V39H222Z"/>
+   <path d="M263 0H292V8H272V15H289V23H272V31H292V39H263Z"/>
+  </g>
+ </g>
+ <g fill="url(#busYellow)" transform="translate(3 55)">
+  <path d="M0 14L14 0H64L78 14V38H51V23H27V43L78 65V104L64 118H14L0 104V80H27V95H51V79L0 56Z"/>
+  <use href="#blockE" x="89"/>
+  <path d="M168 0H197L213 88L229 0H257L232 118H193Z"/>
+  <use href="#blockE" x="265"/>
+  <path d="M347 0H375L409 68V0H435V118H408L373 50V118H347Z"/>
+ </g>
+ <path fill="#16232e" opacity=".43" d="M7 89l45 1-45 1zm55 41 19 1-19 2zm34 26 60 1-60 1zm95-89 11 1-10 2zm88 8 43 2-43 .3zm-11 69 22-1-21 2zm87-65 19 1-21 1zm46 82 37-1-36 2z"/>
+</svg>
